@@ -9,7 +9,8 @@
     "d02-1": "ts-node d02/solver.p1.ts",
     "d02-2": "ts-node d02/solver.p2.ts",
     "d03-1": "ts-node d03/solver.p1.ts",
-    "d03-2": "ts-node d03/solver.p2.ts"
+    "d03-2": "ts-node d03/solver.p2.ts",
+    "d05-1": "ts-node d05/solver.p1.ts"
   },
   "repository": {
     "type": "git",
